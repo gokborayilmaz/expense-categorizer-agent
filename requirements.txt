@@ -1,0 +1,3 @@
+upsonic
+pydantic
+python-dotenv
