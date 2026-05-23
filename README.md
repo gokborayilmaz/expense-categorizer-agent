@@ -1,4 +1,4 @@
-# 📊 Expense Categorizer Agent
+# 📊 Expense Categorizer Agent (Every day New AI Agent Twitter Series Day -2- Agent)
 
 A direct, lightweight Pydantic-powered agent using UpsonicAI to quickly and cheaply categorize credit card CSV statements.
 
